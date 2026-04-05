@@ -7,13 +7,6 @@ A proposta do projeto melhorar e arrumar o sistema da empersa SocialConnect.
 
 ---
 
-## 🏢 Sobre a Empresa
-A **Social Connect** é uma empresa inovadora de carros focada no setor automotivo que busca fabricar carros elétricos de alta performance.  
-
-Nosso site oferece carros com a cara de cada cliente.
-
----
-
 ## 🛠️ Tecnologias Utilizadas
 - HTML  
 - CSS  
